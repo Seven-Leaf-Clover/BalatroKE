@@ -8,7 +8,7 @@ This exercise quickly started to greatly develop my own ideas about the game, an
 
 Almost all changes and their explanation can be reviewed in the "BKE Design" PDF found in the game's files.
 
-Overall BKE makes a wide variety of changes to improve upon the feel of the game, but primarily focuses on fixing the following:
+Overall BKE makes a wide variety of changes to improve upon the game, but primarily focuses on fixing the following:
 
   * The only winning strategies at higher Stakes being based around smaller hands
 
