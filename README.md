@@ -1,6 +1,8 @@
 ## Balatro: King's Edition
 
-Balatro: King’s Edition is the culmination of many insights I discovered during the development of a small mod called “Trifolium”, which was initially meant to simply tweak the numbers in mods found in the Balatro community to balance them in line with the base game and to change a few things that bothered me about it. This exercise quickly started to greatly develop my own ideas about the game, and after 11 months of constant work I believe I have developed the most important changes to fundamentally improve upon Balatro while maintaining the feel of the game intact.
+Balatro: King’s Edition is the culmination of many insights I discovered during the development of a small mod called “Trifolium”, which was initially meant to simply tweak the numbers in mods found in the Balatro community to balance them in line with the base game and to change a few things that bothered me about it. 
+
+This exercise quickly started to greatly develop my own ideas about the game, and after 11 months of constant work I believe I have developed the most important changes to fundamentally improve upon Balatro while maintaining the feel of the game intact.
 
 ## Content
 
@@ -18,7 +20,7 @@ Overall BKE makes a wide variety of changes to improve upon the feel of the game
 
 Suggestions and Bug reports are welcome here on GitHub and on Discord.
 
-Any questions or ideas you want to share about the project are welcome in my mail and also on my Discord.
+Any questions or ideas you want to share about the project are welcome in my mail and also on Discord.
 
 Mail: Seven-Leaf-Clovers@protonmail.com
 
@@ -28,7 +30,9 @@ You may also use the BKE Discord thread if you wish.
 
 ## Support
 
-If you have found anything of value in this project and wish to support I would really appreciate it. I will use the resources to improve my ancient set-up and free up time.
+If you have found anything of value in this project and wish to support, I would really appreciate it. 
+
+I will use the resources to improve my ancient set-up and free up time to keep on supporting BKE and making stuff.
 
 Buymeacoffee: https://buymeacoffee.com/seven.leaf.clover
 
