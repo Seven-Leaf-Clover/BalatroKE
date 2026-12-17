@@ -1,0 +1,37 @@
+## Balatro: King's Edition
+
+Balatro: King’s Edition is the culmination of many insights I discovered during the development of a small mod called “Trifolium”, which was initially meant to simply tweak the numbers in mods found in the Balatro community to balance them in line with the base game and to change a few things that bothered me about it. This exercise quickly started to greatly develop my own ideas about the game, and after 11 months of constant work I believe I have developed the most important changes to fundamentally improve upon Balatro while maintaining the feel of the game intact.
+
+## Content
+
+Almost all changes and their explanation can be reviewed in the "BKE Design" PDF found in the game's files.
+
+Overall BKE makes a wide variety of changes to improve upon the feel of the game, but primarily focuses on fixing the following:
+
+  * The only winning strategies at higher Stakes being based around smaller hands
+
+  * Tags almost never being worth choosing over playing a Blind
+
+  * Jokers designed around enhancements being unplayable
+  
+## Communication
+
+Suggestions and Bug reports are welcome here on GitHub and on Discord.
+
+Any questions or ideas you want to share about the project are welcome in my mail and also on my Discord.
+
+Mail: Seven-Leaf-Clovers@protonmail.com
+
+Discord Username: clovers00
+
+You may also use the BKE Discord thread if you wish.
+
+## Support
+
+If you have found anything of value in this project and wish to support I would really appreciate it. I will use the resources to improve my ancient set-up and free up time.
+
+Buymeacoffee: https://buymeacoffee.com/seven.leaf.clover
+
+Liberapay: https://liberapay.com/Seven-Leaf-Clover/
+
+
