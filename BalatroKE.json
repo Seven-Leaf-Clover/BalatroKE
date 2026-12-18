@@ -1,0 +1,16 @@
+{
+	"id": "BalatroKE",
+	"name": "Balatro: King's Edition",
+	"display_name": "King's Edition",
+	"author": ["Clover"],
+	"description": "A systematic improvement of Balatro",
+	"prefix": "bke",
+	"main_file": "main.lua",
+	"priority": 77777,
+	"badge_colour": "bda453",
+	"badge_text_colour": "FFFFFF",
+	"version": "1.0",
+	"dependencies": [
+
+	        ],
+}

@@ -1,0 +1,9 @@
+{
+	"name": "Balatro: King's Edition",
+	"description": "A Systematic Improvement of Balatro",
+	"version_number": "1.0.0",
+	"website_url": "https://github.com/Seven-Leaf-Clover/BalatroKE",
+	"dependencies": ["Thunderstore-lovely-0.10.0",
+	                 "Steamodded-Steamodded-26.1002.0"
+	]
+}
