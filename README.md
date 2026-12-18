@@ -20,7 +20,7 @@ Because of all of these changes, BKE is meant to be played on its own or at the 
   
 ## Communication
 
-Suggestions and Bug reports are welcome here on GitHub and on Discord.
+Suggestions and Bug reports are welcome on GitHub and on Discord.
 
 Any questions or ideas you want to share about the project are welcome in my mail and also on Discord.
 
