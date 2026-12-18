@@ -15,6 +15,8 @@ Overall BKE makes a wide variety of changes to improve upon the game, but primar
   * Tags almost never being worth choosing over playing a Blind
 
   * Jokers designed around enhancements being unplayable
+
+Because of all of these changes, BKE is meant to be played on its own or at the very least without any other mods that significantly change the game.
   
 ## Communication
 
