@@ -17,6 +17,24 @@ Overall BKE makes a wide variety of changes to improve upon the game, but primar
   * Jokers designed around enhancements being unplayable
 
 Because of all of these changes, BKE is meant to be played on its own or at the very least without any other mods that significantly change the game.
+
+## Other Works
+
+Check out other mods I have worked on. They strive to have as high of quality as BKE.
+
+Fabula:
+
+* GitHub: https://github.com/Seven-Leaf-Clover/Fabula
+* Thunderstore: https://thunderstore.io/c/balatro/p/SevenLeafClover/Fabula/
+
+Triifolium ( It's obsolete now, but just in case any of you are curious about it):
+
+* GitHub: https://github.com/Seven-Leaf-Clover/Trifolium
+* Thunderstore: https://thunderstore.io/c/balatro/p/SevenLeafClover/Trifolium/
+
+O's Melodies (A music only mod I helped bring back to life with wonderful songs by Opan. Check out the Bossa Nova cover!):
+
+* GitHub: https://github.com/Seven-Leaf-Clover/OsMelodies
   
 ## Communication
 
