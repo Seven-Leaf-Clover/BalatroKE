@@ -32,7 +32,7 @@ Triifolium ( It's obsolete now, but just in case any of you are curious about it
 * GitHub: https://github.com/Seven-Leaf-Clover/Trifolium
 * Thunderstore: https://thunderstore.io/c/balatro/p/SevenLeafClover/Trifolium/
 
-O's Melodies (A music only mod I helped bring back to life with wonderful songs by Opan. Check out the Bossa Nova cover!):
+O's Melodies (A music only mod I helped bring back to life with wonderful songs by Opan):
 
 * GitHub: https://github.com/Seven-Leaf-Clover/OsMelodies
   
