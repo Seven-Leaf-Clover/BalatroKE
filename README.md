@@ -20,19 +20,19 @@ Because of all of these changes, BKE is meant to be played on its own or at the 
 
 ## Other Works
 
-Check out other mods I have worked on. They strive to have as high of quality as BKE.
+Check out these other mods I have worked on. They strive to have as high of quality as BKE.
 
-Fabula:
+Fabula - Slightly complex and flavorful decks:
 
 * GitHub: https://github.com/Seven-Leaf-Clover/Fabula
 * Thunderstore: https://thunderstore.io/c/balatro/p/SevenLeafClover/Fabula/
 
-Triifolium ( It's obsolete now, but just in case any of you are curious about it):
+Triifolium - It's obsolete now, but just in case any of you are curious about it:
 
 * GitHub: https://github.com/Seven-Leaf-Clover/Trifolium
 * Thunderstore: https://thunderstore.io/c/balatro/p/SevenLeafClover/Trifolium/
 
-O's Melodies (A music only mod I helped bring back to life with wonderful songs by Opan):
+O's Melodies - A music only mod I helped bring back to life with wonderful songs by Opan:
 
 * GitHub: https://github.com/Seven-Leaf-Clover/OsMelodies
   
